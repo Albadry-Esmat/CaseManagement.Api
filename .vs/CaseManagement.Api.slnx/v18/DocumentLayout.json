@@ -1,0 +1,264 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Albadry Esmat\\Downloads\\D365 CRM\\Training\\CaseManagement.Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CA63F034-5AAF-76F3-BBAD-8EE93F920F76}|CaseManagement.Api.csproj|c:\\users\\albadry esmat\\downloads\\d365 crm\\training\\casemanagement.api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA63F034-5AAF-76F3-BBAD-8EE93F920F76}|CaseManagement.Api.csproj|solutionrelative:controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA63F034-5AAF-76F3-BBAD-8EE93F920F76}|CaseManagement.Api.csproj|c:\\users\\albadry esmat\\downloads\\d365 crm\\training\\casemanagement.api\\controllers\\accountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA63F034-5AAF-76F3-BBAD-8EE93F920F76}|CaseManagement.Api.csproj|solutionrelative:controllers\\accountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA63F034-5AAF-76F3-BBAD-8EE93F920F76}|CaseManagement.Api.csproj|c:\\users\\albadry esmat\\downloads\\d365 crm\\training\\casemanagement.api\\configurations\\dataverseoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA63F034-5AAF-76F3-BBAD-8EE93F920F76}|CaseManagement.Api.csproj|solutionrelative:configurations\\dataverseoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA63F034-5AAF-76F3-BBAD-8EE93F920F76}|CaseManagement.Api.csproj|c:\\users\\albadry esmat\\downloads\\d365 crm\\training\\casemanagement.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CA63F034-5AAF-76F3-BBAD-8EE93F920F76}|CaseManagement.Api.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA63F034-5AAF-76F3-BBAD-8EE93F920F76}|CaseManagement.Api.csproj|c:\\users\\albadry esmat\\downloads\\d365 crm\\training\\casemanagement.api\\casemanagement.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CA63F034-5AAF-76F3-BBAD-8EE93F920F76}|CaseManagement.Api.csproj|solutionrelative:casemanagement.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA63F034-5AAF-76F3-BBAD-8EE93F920F76}|CaseManagement.Api.csproj|c:\\users\\albadry esmat\\downloads\\d365 crm\\training\\casemanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA63F034-5AAF-76F3-BBAD-8EE93F920F76}|CaseManagement.Api.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA63F034-5AAF-76F3-BBAD-8EE93F920F76}|CaseManagement.Api.csproj|c:\\users\\albadry esmat\\downloads\\d365 crm\\training\\casemanagement.api\\services\\dataverseserviceclientfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA63F034-5AAF-76F3-BBAD-8EE93F920F76}|CaseManagement.Api.csproj|solutionrelative:services\\dataverseserviceclientfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA63F034-5AAF-76F3-BBAD-8EE93F920F76}|CaseManagement.Api.csproj|c:\\users\\albadry esmat\\downloads\\d365 crm\\training\\casemanagement.api\\casemanagement.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{CA63F034-5AAF-76F3-BBAD-8EE93F920F76}|CaseManagement.Api.csproj|solutionrelative:casemanagement.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA63F034-5AAF-76F3-BBAD-8EE93F920F76}|CaseManagement.Api.csproj|c:\\users\\albadry esmat\\downloads\\d365 crm\\training\\casemanagement.api\\appsettings.staging.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CA63F034-5AAF-76F3-BBAD-8EE93F920F76}|CaseManagement.Api.csproj|solutionrelative:appsettings.staging.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA63F034-5AAF-76F3-BBAD-8EE93F920F76}|CaseManagement.Api.csproj|c:\\users\\albadry esmat\\downloads\\d365 crm\\training\\casemanagement.api\\appsettings.production.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CA63F034-5AAF-76F3-BBAD-8EE93F920F76}|CaseManagement.Api.csproj|solutionrelative:appsettings.production.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA63F034-5AAF-76F3-BBAD-8EE93F920F76}|CaseManagement.Api.csproj|c:\\users\\albadry esmat\\downloads\\d365 crm\\training\\casemanagement.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CA63F034-5AAF-76F3-BBAD-8EE93F920F76}|CaseManagement.Api.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA63F034-5AAF-76F3-BBAD-8EE93F920F76}|CaseManagement.Api.csproj|c:\\users\\albadry esmat\\downloads\\d365 crm\\training\\casemanagement.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CA63F034-5AAF-76F3-BBAD-8EE93F920F76}|CaseManagement.Api.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA63F034-5AAF-76F3-BBAD-8EE93F920F76}|CaseManagement.Api.csproj|c:\\users\\albadry esmat\\downloads\\d365 crm\\training\\casemanagement.api\\services\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA63F034-5AAF-76F3-BBAD-8EE93F920F76}|CaseManagement.Api.csproj|solutionrelative:services\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA63F034-5AAF-76F3-BBAD-8EE93F920F76}|CaseManagement.Api.csproj|c:\\users\\albadry esmat\\downloads\\d365 crm\\training\\casemanagement.api\\models\\accountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA63F034-5AAF-76F3-BBAD-8EE93F920F76}|CaseManagement.Api.csproj|solutionrelative:models\\accountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA63F034-5AAF-76F3-BBAD-8EE93F920F76}|CaseManagement.Api.csproj|c:\\users\\albadry esmat\\downloads\\d365 crm\\training\\casemanagement.api\\casemanagement.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{CA63F034-5AAF-76F3-BBAD-8EE93F920F76}|CaseManagement.Api.csproj|solutionrelative:casemanagement.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 15,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AccountsController.cs",
+              "DocumentMoniker": "C:\\Users\\Albadry Esmat\\Downloads\\D365 CRM\\Training\\CaseManagement.Api\\Controllers\\AccountsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountsController.cs",
+              "ToolTip": "C:\\Users\\Albadry Esmat\\Downloads\\D365 CRM\\Training\\CaseManagement.Api\\Controllers\\AccountsController.cs",
+              "RelativeToolTip": "Controllers\\AccountsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T05:32:28.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AccountService.cs",
+              "DocumentMoniker": "C:\\Users\\Albadry Esmat\\Downloads\\D365 CRM\\Training\\CaseManagement.Api\\Services\\AccountService.cs",
+              "RelativeDocumentMoniker": "Services\\AccountService.cs",
+              "ToolTip": "C:\\Users\\Albadry Esmat\\Downloads\\D365 CRM\\Training\\CaseManagement.Api\\Services\\AccountService.cs",
+              "RelativeToolTip": "Services\\AccountService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T05:31:01.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AccountDto.cs",
+              "DocumentMoniker": "C:\\Users\\Albadry Esmat\\Downloads\\D365 CRM\\Training\\CaseManagement.Api\\Models\\AccountDto.cs",
+              "RelativeDocumentMoniker": "Models\\AccountDto.cs",
+              "ToolTip": "C:\\Users\\Albadry Esmat\\Downloads\\D365 CRM\\Training\\CaseManagement.Api\\Models\\AccountDto.cs",
+              "RelativeToolTip": "Models\\AccountDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T05:29:21.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DataverseServiceClientFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Albadry Esmat\\Downloads\\D365 CRM\\Training\\CaseManagement.Api\\Services\\DataverseServiceClientFactory.cs",
+              "RelativeDocumentMoniker": "Services\\DataverseServiceClientFactory.cs",
+              "ToolTip": "C:\\Users\\Albadry Esmat\\Downloads\\D365 CRM\\Training\\CaseManagement.Api\\Services\\DataverseServiceClientFactory.cs",
+              "RelativeToolTip": "Services\\DataverseServiceClientFactory.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAkwDcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T03:12:44.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DataverseOptions.cs",
+              "DocumentMoniker": "C:\\Users\\Albadry Esmat\\Downloads\\D365 CRM\\Training\\CaseManagement.Api\\Configurations\\DataverseOptions.cs",
+              "RelativeDocumentMoniker": "Configurations\\DataverseOptions.cs",
+              "ToolTip": "C:\\Users\\Albadry Esmat\\Downloads\\D365 CRM\\Training\\CaseManagement.Api\\Configurations\\DataverseOptions.cs",
+              "RelativeToolTip": "Configurations\\DataverseOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T02:34:49.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.Staging.json",
+              "DocumentMoniker": "C:\\Users\\Albadry Esmat\\Downloads\\D365 CRM\\Training\\CaseManagement.Api\\appsettings.Staging.json",
+              "RelativeDocumentMoniker": "appsettings.Staging.json",
+              "ToolTip": "C:\\Users\\Albadry Esmat\\Downloads\\D365 CRM\\Training\\CaseManagement.Api\\appsettings.Staging.json",
+              "RelativeToolTip": "appsettings.Staging.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-24T01:39:51.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.Production.json",
+              "DocumentMoniker": "C:\\Users\\Albadry Esmat\\Downloads\\D365 CRM\\Training\\CaseManagement.Api\\appsettings.Production.json",
+              "RelativeDocumentMoniker": "appsettings.Production.json",
+              "ToolTip": "C:\\Users\\Albadry Esmat\\Downloads\\D365 CRM\\Training\\CaseManagement.Api\\appsettings.Production.json",
+              "RelativeToolTip": "appsettings.Production.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-24T01:38:36.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Albadry Esmat\\Downloads\\D365 CRM\\Training\\CaseManagement.Api\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Albadry Esmat\\Downloads\\D365 CRM\\Training\\CaseManagement.Api\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-24T01:38:18.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CaseManagement.Api.csproj",
+              "DocumentMoniker": "C:\\Users\\Albadry Esmat\\Downloads\\D365 CRM\\Training\\CaseManagement.Api\\CaseManagement.Api.csproj",
+              "RelativeDocumentMoniker": "CaseManagement.Api.csproj",
+              "ToolTip": "C:\\Users\\Albadry Esmat\\Downloads\\D365 CRM\\Training\\CaseManagement.Api\\CaseManagement.Api.csproj",
+              "RelativeToolTip": "CaseManagement.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-21T19:36:54.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Albadry Esmat\\Downloads\\D365 CRM\\Training\\CaseManagement.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Albadry Esmat\\Downloads\\D365 CRM\\Training\\CaseManagement.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAmwCUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-21T19:11:30.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CaseManagement.Api",
+              "DocumentMoniker": "C:\\Users\\Albadry Esmat\\Downloads\\D365 CRM\\Training\\CaseManagement.Api\\CaseManagement.Api.csproj",
+              "RelativeDocumentMoniker": "CaseManagement.Api.csproj",
+              "ToolTip": "C:\\Users\\Albadry Esmat\\Downloads\\D365 CRM\\Training\\CaseManagement.Api\\CaseManagement.Api.csproj",
+              "RelativeToolTip": "CaseManagement.Api.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-21T19:11:25.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Albadry Esmat\\Downloads\\D365 CRM\\Training\\CaseManagement.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Albadry Esmat\\Downloads\\D365 CRM\\Training\\CaseManagement.Api\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T19:05:49.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CaseManagement.Api.http",
+              "DocumentMoniker": "C:\\Users\\Albadry Esmat\\Downloads\\D365 CRM\\Training\\CaseManagement.Api\\CaseManagement.Api.http",
+              "RelativeDocumentMoniker": "CaseManagement.Api.http",
+              "ToolTip": "C:\\Users\\Albadry Esmat\\Downloads\\D365 CRM\\Training\\CaseManagement.Api\\CaseManagement.Api.http",
+              "RelativeToolTip": "CaseManagement.Api.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-07-21T19:11:13.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Albadry Esmat\\Downloads\\D365 CRM\\Training\\CaseManagement.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Albadry Esmat\\Downloads\\D365 CRM\\Training\\CaseManagement.Api\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-21T19:11:09.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\Albadry Esmat\\Downloads\\D365 CRM\\Training\\CaseManagement.Api\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\Albadry Esmat\\Downloads\\D365 CRM\\Training\\CaseManagement.Api\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T18:51:34.531Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
